@@ -1,5 +1,3 @@
-# Funcionalidades
-
 ## Cadastro de uma nova feira
 ### Requisição HTTP 
 ```
